@@ -5,5 +5,9 @@ export default defineConfig({
   plugins: [
     tailwindcss(),
   ],
+  server: {
+    host: '0.0.0.0',
+    port: 5173,
+  },
   darkMode: 'class',
 })
